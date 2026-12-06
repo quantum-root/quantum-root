@@ -6,7 +6,6 @@
 
 <table align="center" width="800">
   <tr>
-    <!-- SOL TABLO: Tech Tools -->
     <td width="50%" valign="top">
       <table width="100%">
         <thead>
